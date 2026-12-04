@@ -1,0 +1,14 @@
+{
+  "experiment": "E0_baseline",
+  "min_confidence": 0.0,
+  "voxel_mm": 4.0,
+  "band_mm": 16.0,
+  "valid_depth_pixels": 81066,
+  "valid_depth_fraction": 0.26388671875,
+  "retained_depth_fraction": 1.0,
+  "raw_vertices": 14680,
+  "referenced_vertices": 10562,
+  "unused_vertices": 4118,
+  "faces": 17848,
+  "fusion_seconds": 0.03447980000055395
+}

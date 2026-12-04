@@ -1,0 +1,14 @@
+{
+  "experiment": "E2_conf010",
+  "min_confidence": 0.1,
+  "voxel_mm": 4.0,
+  "band_mm": 16.0,
+  "valid_depth_pixels": 77673,
+  "valid_depth_fraction": 0.252841796875,
+  "retained_depth_fraction": 0.9581452150099918,
+  "raw_vertices": 14282,
+  "referenced_vertices": 10226,
+  "unused_vertices": 4056,
+  "faces": 17234,
+  "fusion_seconds": 0.03702479999992647
+}
