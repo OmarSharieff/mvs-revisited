@@ -1,0 +1,46 @@
+{
+  "input": "results/real/inputs.npz, maps.npz and mesh.ply",
+  "input_sha256": {
+    "inputs.npz": "ad5831020e88f23bc1c47d3ed46ad6c4616a1b8281f6a5b44bdf87812c865294",
+    "maps.npz": "01b5153e421ba6943e575d3d67e0137e617715f2e812549e44f37358f0699037",
+    "mesh.ply": "4ea366aa8ec4d5e7c23ac845b932b67a89e8c6bfeaf61532c5466f7b61871e58"
+  },
+  "foreground_masks": "not used",
+  "metrics": "descriptive counts and runtime; no ground-truth accuracy",
+  "timing": "fusion only, excludes depth estimation, rasterization, plotting",
+  "band": "four voxels; changes with voxel size in original fuse()",
+  "visualization": "triangle silhouettes of retained faces; same depth scale",
+  "views_inspected": [
+    0,
+    4,
+    8,
+    12
+  ],
+  "experiments": [
+    {
+      "name": "E0_baseline",
+      "min_confidence": 0.0,
+      "voxel_mm": 4.0
+    },
+    {
+      "name": "E1_conf005",
+      "min_confidence": 0.05,
+      "voxel_mm": 4.0
+    },
+    {
+      "name": "E2_conf010",
+      "min_confidence": 0.1,
+      "voxel_mm": 4.0
+    },
+    {
+      "name": "E3_conf020",
+      "min_confidence": 0.2,
+      "voxel_mm": 4.0
+    },
+    {
+      "name": "E4_voxel2mm",
+      "min_confidence": 0.0,
+      "voxel_mm": 2.0
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "experiment": "E4_voxel2mm",
+  "min_confidence": 0.0,
+  "voxel_mm": 2.0,
+  "band_mm": 8.0,
+  "valid_depth_pixels": 81066,
+  "valid_depth_fraction": 0.26388671875,
+  "retained_depth_fraction": 1.0,
+  "raw_vertices": 91783,
+  "referenced_vertices": 49174,
+  "unused_vertices": 42609,
+  "faces": 77438,
+  "fusion_seconds": 0.3485011000011582
+}
